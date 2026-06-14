@@ -1,0 +1,25 @@
+<div class="form-group" id="site-visit-group">
+                            <label>Site Visit Agreement</label>
+                            <div class="radio-group">
+                                <div class="radio-option">
+                                    <input type="radio" id="kumasi" name="site-visit" value="Within Kumasi(GH₵ 200)"
+                                        required>
+                                    <label for="kumasi">Within Kumasi (GH₵ 200)</label>
+                                </div>
+                                <div class="radio-option">
+                                    <input type="radio" id="ashanti" name="site-visit"
+                                        value="Anywhere In Ashanti Region Except Kumasi(GH₵ 600)">
+                                    <label for="ashanti">Anywhere In Ashanti Region Except Kumasi (GH₵ 600)</label>
+                                </div>
+                                <div class="radio-option">
+                                    <input type="radio" id="other-regions" name="site-visit"
+                                        value="Other Regions(GH₵ 1200)">
+                                    <label for="other-regions">Other Regions (GH₵ 1200)</label>
+                                </div>
+                                <div class="radio-option">
+                                    <input type="radio" id="other-country" name="site-visit"
+                                        value="Other Country Except Ghana($2000-$3500)">
+                                    <label for="other-country">Other Country Except Ghana ($2000-$3500)</label>
+                                </div>
+                            </div>
+                        </div>
